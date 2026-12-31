@@ -1,7 +1,7 @@
 {
-  "version": "2.6.5",
-  "code": 265,
-  "sha256": "cd882a583619978d2df325f85576003f4b067c314cd69dfc3f0d36fc47da2c61",
+  "version": "2.6.6",
+  "code": 266,
+  "sha256": "ee91ef367ba21d0a4582d215f82fb58a4f1e76651fdad2ec3df7c84b87205f6e",
   "publish": true,
-  "notes": "Fixed the repeated update popup after restarting Arena TV. More startup buffering for full-screen playback and a higher initial quality target for single-channel web playback."
+  "notes": "Restored shorter startup buffering. Reduced background guide activity and preview restarts. Improved adaptive playback, stream selection and web player recovery."
 }
