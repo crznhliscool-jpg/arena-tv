@@ -1,7 +1,7 @@
 {
-  "version": "2.6.1",
-  "code": 261,
-  "sha256": "9194fc3b104796bf8db94b1728b438fef1e0ce9a356e462767740b85d0c4d7ef",
+  "version": "2.6.2",
+  "code": 262,
+  "sha256": "121a74ed2cb7db7bbf53b8390d1d0def637ba7191fbd6d9155f3aa3e668f3021",
   "publish": true,
-  "notes": "A new Arena logo: in the app, on your home screen and in the intro.\nA new start-up sound."
+  "notes": "Categories are back at the side, so Left always gets you to them.\nThe guide scrolls smoothly and keeps your channel in the middle of the screen.\nHold OK on a channel and a menu opens at the side. It opens sooner, so you no longer start the channel by accident.\nAdd favorites: go through your categories or search, and tick as many channels as you like.\nOne clean font everywhere.\nArena notices new versions sooner."
 }
