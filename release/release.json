@@ -1,7 +1,7 @@
 {
-  "version": "2.6.0",
-  "code": 260,
-  "sha256": "025cff68f11a0513d675431d5826d1eab4e79ad68d9bde11876f77477a6d42f1",
+  "version": "2.6.1",
+  "code": 261,
+  "sha256": "9194fc3b104796bf8db94b1728b438fef1e0ce9a356e462767740b85d0c4d7ef",
   "publish": true,
-  "notes": "Hold OK while watching full screen to open a menu: Multi-Screen, channels, favorites, recording and more.\nNew versions now pop up after you leave a channel. Update right away or choose Later.\nPatch notes for every version are in Settings › Updates.\nLeft on the remote takes you back to the sidebar from every menu.\nNew look for the date and time above the guide."
+  "notes": "A new Arena logo: in the app, on your home screen and in the intro.\nA new start-up sound."
 }
