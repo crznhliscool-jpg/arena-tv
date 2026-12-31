@@ -1,7 +1,7 @@
 {
-  "version": "2.6.6",
-  "code": 266,
-  "sha256": "ee91ef367ba21d0a4582d215f82fb58a4f1e76651fdad2ec3df7c84b87205f6e",
+  "version": "2.6.7",
+  "code": 267,
+  "sha256": "a2c6989e0779b3edd08dd959ba69cbea97f1daf68432aa0609816a9e40067d08",
   "publish": true,
-  "notes": "Restored shorter startup buffering. Reduced background guide activity and preview restarts. Improved adaptive playback, stream selection and web player recovery."
+  "notes": "Auto learns from repeated low buffer events. Hold OK in the guide to choose HLS or MPEG-TS on supported channels. Playback info now shows sampled buffer lows."
 }
