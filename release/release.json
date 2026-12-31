@@ -1,7 +1,7 @@
 {
-  "version": "2.6.3",
-  "code": 263,
-  "sha256": "08eeb73bfc63c3828a64d8e07388bcfcbdd418e428446d5b219410cdd9d0a837",
+  "version": "2.6.4",
+  "code": 264,
+  "sha256": "2bb4ba8f2f54e358ef0e24a0c5cdb1c1d52735858fe42ed3dc8f09952182b5c0",
   "publish": true,
-  "notes": "The update pop-up now shows by itself. Arena looks for new versions while you use it.\nNo more pop-up about the version you just installed.\nArena learns which stream type starts fastest with your provider.\nThe glow is gone from the start screen."
+  "notes": "Arena checks for updates every 30 seconds while open and shows a popup in the guide.\nSmoother remote scrolling through channels and patch notes."
 }
