@@ -1,7 +1,7 @@
 {
-  "version": "2.6.4",
-  "code": 264,
-  "sha256": "2bb4ba8f2f54e358ef0e24a0c5cdb1c1d52735858fe42ed3dc8f09952182b5c0",
+  "version": "2.6.5",
+  "code": 265,
+  "sha256": "cd882a583619978d2df325f85576003f4b067c314cd69dfc3f0d36fc47da2c61",
   "publish": true,
-  "notes": "Arena checks for updates every 30 seconds while open and shows a popup in the guide.\nSmoother remote scrolling through channels and patch notes."
+  "notes": "Fixed the repeated update popup after restarting Arena TV. More startup buffering for full-screen playback and a higher initial quality target for single-channel web playback."
 }
