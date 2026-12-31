@@ -1,7 +1,7 @@
 {
-  "version": "2.6.7",
-  "code": 267,
-  "sha256": "a2c6989e0779b3edd08dd959ba69cbea97f1daf68432aa0609816a9e40067d08",
+  "version": "2.6.8",
+  "code": 268,
+  "sha256": "9a8cf47afcbf295c82155c764bee20dd6e248fe718e465adc48048e61d1c1005",
   "publish": true,
-  "notes": "Auto learns from repeated low buffer events. Hold OK in the guide to choose HLS or MPEG-TS on supported channels. Playback info now shows sampled buffer lows."
+  "notes": "Fixed Multi-Screen: leave Arena or go to the guide, come back, and every picture starts again.\nA screen that drops out keeps trying until it plays."
 }
