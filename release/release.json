@@ -1,7 +1,7 @@
 {
-  "version": "2.5.0",
-  "code": 250,
-  "sha256": "431a8bc6e46c78ca8d962b1e028208d9abc4c799e4f5c7a1037302bc35bbb2cb",
-  "publish": false,
-  "notes": "Signing test. Not published."
+  "version": "2.6.0",
+  "code": 260,
+  "sha256": "025cff68f11a0513d675431d5826d1eab4e79ad68d9bde11876f77477a6d42f1",
+  "publish": true,
+  "notes": "Hold OK while watching full screen to open a menu: Multi-Screen, channels, favorites, recording and more.\nNew versions now pop up after you leave a channel. Update right away or choose Later.\nPatch notes for every version are in Settings › Updates.\nLeft on the remote takes you back to the sidebar from every menu.\nNew look for the date and time above the guide."
 }
