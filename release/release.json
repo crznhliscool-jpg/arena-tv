@@ -1,7 +1,7 @@
 {
-  "version": "2.6.8",
-  "code": 268,
-  "sha256": "9a8cf47afcbf295c82155c764bee20dd6e248fe718e465adc48048e61d1c1005",
+  "version": "2.7.0",
+  "code": 270,
+  "sha256": "e7aaf0696d43b1047c074d565835919ad6393087a1254113e352def8b715e987",
   "publish": true,
-  "notes": "Fixed Multi-Screen: leave Arena or go to the guide, come back, and every picture starts again.\nA screen that drops out keeps trying until it plays."
+  "notes": "New Movies & shows section in the sidebar, with your provider's own library.\nPosters by category, search, seasons and episodes, Continue watching and My list.\nThe app is now just called Arena TV on your home screen."
 }
