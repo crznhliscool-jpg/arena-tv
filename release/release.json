@@ -1,7 +1,7 @@
 {
-  "version": "2.7.6",
-  "code": 276,
-  "sha256": "53cf0fd80e29fecd04c0d36b81d07f8e51ee22935737a0991b30e47700b15ae2",
+  "version": "2.7.7",
+  "code": 277,
+  "sha256": "37d41f9a407a68ce26e50ee4eef4f5af5b4a7194babf1897f1ecb3530417e4dd",
   "publish": true,
-  "notes": "Adding a big playlist no longer freezes Arena, and you can keep using it while it loads.\nIf a playlist can't be added, Arena tells you why. Provider links (get.php) load the fast way, with categories and movies.\nTyping uses your device's own keyboard, and what you typed stays if you leave the page.\nChannels start sooner in full screen, and still build a bigger reserve after a hiccup."
+  "notes": "Press Home while adding a playlist and Arena stops working at once, closes the keyboard and carries on when you come back.\nLoading a playlist is lighter on your device."
 }
