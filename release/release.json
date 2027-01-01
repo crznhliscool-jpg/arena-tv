@@ -1,7 +1,7 @@
 {
-  "version": "2.7.4",
-  "code": 274,
-  "sha256": "edaeef077262cd0bc9fe599765d2a3a19bc5dfe5867f4f59a7b692665a7d4875",
+  "version": "2.7.5",
+  "code": 275,
+  "sha256": "b33f45a0063c7d86bd6ab9de8e703712ac15a339341fa32796e02614ccc2792d",
   "publish": true,
-  "notes": "Multi-Screen uses your real guide: starting, adding or changing a screen opens the same guide as the main menu, while your screens keep playing.\nNo more flash of the old channel when you switch a screen.\nWorks on more TV boxes. Arena adjusts to your device: smaller boxes and sticks get a lighter, faster look and fewer Multi-Screen pictures.\nOpens on older Android TV boxes that could not start it before."
+  "notes": "Less lag: Arena keeps about twice as much video in reserve, so a hiccup in your internet or provider is less likely to stop the picture. Same quality.\nSome channels take a second or two longer to start."
 }
