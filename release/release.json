@@ -1,7 +1,7 @@
 {
-  "version": "2.7.5",
-  "code": 275,
-  "sha256": "b33f45a0063c7d86bd6ab9de8e703712ac15a339341fa32796e02614ccc2792d",
+  "version": "2.7.6",
+  "code": 276,
+  "sha256": "53cf0fd80e29fecd04c0d36b81d07f8e51ee22935737a0991b30e47700b15ae2",
   "publish": true,
-  "notes": "Less lag: Arena keeps about twice as much video in reserve, so a hiccup in your internet or provider is less likely to stop the picture. Same quality.\nSome channels take a second or two longer to start."
+  "notes": "Adding a big playlist no longer freezes Arena, and you can keep using it while it loads.\nIf a playlist can't be added, Arena tells you why. Provider links (get.php) load the fast way, with categories and movies.\nTyping uses your device's own keyboard, and what you typed stays if you leave the page.\nChannels start sooner in full screen, and still build a bigger reserve after a hiccup."
 }
