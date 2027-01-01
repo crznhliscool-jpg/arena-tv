@@ -1,7 +1,7 @@
 {
-  "version": "2.7.8",
-  "code": 278,
-  "sha256": "8cafdb3f36d6fdeaaa7b2641e5f26987123cd2ec5d8382caa2ae4c957705b08b",
+  "version": "2.7.9",
+  "code": 279,
+  "sha256": "e4d3788c6bc919a9b75b42f03d0c3d7243b33bf39aba3d02f8e77097fa573a4b",
   "publish": true,
-  "notes": "With more than one playlist, each has its own section in the guide with its own categories. Multi-Screen uses the same guide.\nOK on a playlist's name opens or closes it. Rename playlists in Settings > Playlists."
+  "notes": "Sports has CFB and CBB, with every Division I game and the Top 25 first.\nSports has Soccer: every league with a match that day. Pick one league or see them all.\nOpen a soccer match for line-ups, goals, team stats and commentary.\nCollege players can be tracked too.\nUp and Down now scroll plays, team stats and line-ups."
 }
