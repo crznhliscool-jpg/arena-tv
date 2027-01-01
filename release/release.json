@@ -1,7 +1,7 @@
 {
-  "version": "2.7.1",
-  "code": 271,
-  "sha256": "c7ee75eab4efa54bae6cc25cecea20bca4e6b3e050902b5fb2c8503547e930ad",
+  "version": "2.7.2",
+  "code": 272,
+  "sha256": "6774abfee43bcabf55c2d9964a7ac3351bf06cda38f4427c5db76d71cd132147",
   "publish": true,
-  "notes": "Channel lagging? Hold OK and pick Fix lag. It switches to the other stream your provider has, in the same quality, and remembers it.\nArena notices sooner when a channel keeps running dry, and opens it the steadier way next time, even after a restart."
+  "notes": "Multi-Screen now opens on your regular guide categories, in the same order, with the channels beside them.\nPress OK on the channels you want, then Watch. Layouts are still there, top right."
 }
