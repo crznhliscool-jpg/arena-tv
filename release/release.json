@@ -1,7 +1,7 @@
 {
-  "version": "2.7.3",
-  "code": 273,
-  "sha256": "25125c34629a06a3f3895b82908d0135b7aa20bda9d02387385fca30dd8ad8f8",
+  "version": "2.7.4",
+  "code": 274,
+  "sha256": "edaeef077262cd0bc9fe599765d2a3a19bc5dfe5867f4f59a7b692665a7d4875",
   "publish": true,
-  "notes": "A Multi-Screen picture that keeps buffering now switches to your provider's other stream by itself, in the same quality. Arena remembers it.\nIf your internet or provider can't keep up with that many screens, Arena tells you."
+  "notes": "Multi-Screen uses your real guide: starting, adding or changing a screen opens the same guide as the main menu, while your screens keep playing.\nNo more flash of the old channel when you switch a screen.\nWorks on more TV boxes. Arena adjusts to your device: smaller boxes and sticks get a lighter, faster look and fewer Multi-Screen pictures.\nOpens on older Android TV boxes that could not start it before."
 }
