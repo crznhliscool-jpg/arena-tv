@@ -1,7 +1,7 @@
 {
-  "version": "2.7.7",
-  "code": 277,
-  "sha256": "37d41f9a407a68ce26e50ee4eef4f5af5b4a7194babf1897f1ecb3530417e4dd",
+  "version": "2.7.8",
+  "code": 278,
+  "sha256": "8cafdb3f36d6fdeaaa7b2641e5f26987123cd2ec5d8382caa2ae4c957705b08b",
   "publish": true,
-  "notes": "Press Home while adding a playlist and Arena stops working at once, closes the keyboard and carries on when you come back.\nLoading a playlist is lighter on your device."
+  "notes": "With more than one playlist, each has its own section in the guide with its own categories. Multi-Screen uses the same guide.\nOK on a playlist's name opens or closes it. Rename playlists in Settings > Playlists."
 }
